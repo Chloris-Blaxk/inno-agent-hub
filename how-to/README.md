@@ -8,6 +8,7 @@
 |---|---|---|
 | [教学助手快速上手.md](./教学助手快速上手.md) | 面向老师的图文上手指南：简单模式七个助手、普通模式完整功能、配置模型与接入飞书（适用 v0.4.1） | [PDF](./教学助手快速上手.pdf) |
 | [skill-tutorial.md](./skill-tutorial.md) | 用 `agent.md` + `.skills/` 搭建专属学习 Agent（以雅思备考为例） | [PDF](./skill-tutorial.pdf) |
+| [lean-statement-check.md](./lean-statement-check.md) | 给 Lean 证明保留独立的原题类型检查 | Markdown |
 
 > 「教学助手快速上手」的 PDF 已把「搭建专属学习 Agent」作为附录收录在末尾，单文件即可通读两篇。
 
